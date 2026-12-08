@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-07",
+  "pivot": "RWF",
+  "provider": "BNR",
+  "rates": {
+    "AED": {
+      "average": 402.575861,
+      "buying": 401.214446,
+      "selling": 403.937276
+    },
+    "AUD": {
+      "average": 972.570456,
+      "buying": 969.281456,
+      "selling": 975.859456
+    },
+    "BIF": {
+      "average": 0.491608,
+      "buying": 0.489945,
+      "selling": 0.49327
+    },
+    "CAD": {
+      "average": 1038.614466,
+      "buying": 1035.102121,
+      "selling": 1042.126811
+    },
+    "CHF": {
+      "average": 1732.404062,
+      "buying": 1726.545487,
+      "selling": 1738.262637
+    },
+    "CNY": {
+      "average": 221.715902,
+      "buying": 220.966112,
+      "selling": 222.465692
+    },
+    "EUR": {
+      "average": 1599.75864,
+      "buying": 1594.34864,
+      "selling": 1605.16864
+    },
+    "GBP": {
+      "average": 1919.636442,
+      "buying": 1913.144692,
+      "selling": 1926.128192
+    },
+    "INR": {
+      "average": 15.922921,
+      "buying": 15.869074,
+      "selling": 15.976769
+    },
+    "JPY": {
+      "average": 9.189741,
+      "buying": 9.158664,
+      "selling": 9.220819
+    },
+    "KES": {
+      "average": 11.360208,
+      "buying": 11.321791,
+      "selling": 11.398626
+    },
+    "SAR": {
+      "average": 393.804541,
+      "buying": 392.472789,
+      "selling": 395.136294
+    },
+    "TZS": {
+      "average": 0.551488,
+      "buying": 0.549623,
+      "selling": 0.553353
+    },
+    "UGX": {
+      "average": 0.344495,
+      "buying": 0.34333,
+      "selling": 0.34566
+    },
+    "USD": {
+      "average": 1478.52,
+      "buying": 1473.52,
+      "selling": 1483.52
+    },
+    "ZAR": {
+      "average": 84.858916,
+      "buying": 84.571944,
+      "selling": 85.145889
+    }
+  }
+}
